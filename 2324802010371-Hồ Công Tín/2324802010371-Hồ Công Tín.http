@@ -1,0 +1,6 @@
+@_2324802010371_Hồ_Công_Tín_HostAddress = http://localhost:5167
+
+GET {{_2324802010371_Hồ_Công_Tín_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
